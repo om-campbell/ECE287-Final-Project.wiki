@@ -5,6 +5,9 @@ By Owen Campbell and CJ South
 
 ### Background Information
 
+### Description of Design
+
+### Conclusion/Results
 
 ### Proof of System
 //insert youtube link//
