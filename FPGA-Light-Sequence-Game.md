@@ -10,7 +10,7 @@ The main problem that our project is fixing would be someone who has too much ti
 ### Conclusion/Results
 
 ### Proof of System
-//insert youtube link//
+<https://youtube.com/shorts/PEF2lnAozao?feature=share>
 
 
 
